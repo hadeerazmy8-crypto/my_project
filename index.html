@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hadeer Azmy | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #38bdf8;
+            --secondary: #818cf8;
+            --bg: #0b0f1a;
+            --card-bg: #1e293b;
+            --text: #f1f5f9;
+            --accent: #f472b6; 
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', 'Cairo', sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 5%; background: rgba(11, 15, 26, 0.9);
+            position: fixed; width: 100%; top: 0; z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); letter-spacing: 2px; }
+        
+        .hero { padding: 180px 0 60px; text-align: center; }
+        h1 { font-size: 3.5rem; background: linear-gradient(to right, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 700; }
+        .hero p { max-width: 900px; margin: 20px auto; color: #94a3b8; font-size: 1.1rem; text-align: center; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .section-title { text-align: center; margin: 60px 0 40px; font-size: 2.2rem; position: relative; }
+        .section-title::after { content: ''; width: 50px; height: 3px; background: var(--primary); position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); }
+
+        /* الأزرار والأقسام */
+        .pdf-section {
+            background: linear-gradient(145deg, #1e293b, #0f172a);
+            border-radius: 20px;
+            padding: 50px;
+            margin: 40px 0;
+            text-align: center;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+
+        .certificates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .cert-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(244, 114, 182, 0.2);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: 0.3s;
+        }
+        .cert-card:hover { border-color: var(--accent); transform: translateY(-5px); }
+        .cert-card h3 { color: var(--accent); margin-bottom: 15px; font-size: 1.1rem; }
+
+        /* معرض الأعمال */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .card:hover { transform: translateY(-10px); border-color: var(--primary); }
+        .media { width: 100%; height: 250px; object-fit: cover; background: #000; }
+        .info { padding: 20px; }
+        .info h3 { font-size: 1.1rem; color: var(--primary); }
+
+        .btn {
+            display: inline-block; padding: 12px 30px; background: var(--primary);
+            color: var(--bg); text-decoration: none; border-radius: 8px; font-weight: bold;
+            transition: 0.3s; margin-top: 10px;
+        }
+        .btn:hover { background: var(--secondary); }
+        .btn-sm { padding: 8px 20px; font-size: 0.9rem; }
+
+        footer { padding: 60px 0; background: #070a13; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); }
+        .footer-links a { color: var(--text); margin: 0 15px; text-decoration: none; font-size: 0.9rem; }
+
+        @media (max-width: 768px) { h1 { font-size: 2.3rem; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">HADEER AZMY</div>
+        <div class="nav-links">
+            <a href="https://www.linkedin.com/in/hadeer-3zmy-781805269/" target="_blank" style="color:white; text-decoration:none;">LinkedIn</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Hadeer Mohamed Azmy</h1>
+            <p>I am a tech-driven creator and student at the Faculty of Specific Education, specializing in Educational Technology (Computer Science). My expertise lies at the intersection of Programming, Graphic Design, and 3D Animation. I bridge the gap between technical logic and artistic vision to build immersive digital experiences and interactive educational content.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section>
+            <h2 class="section-title">Educational Publication</h2>
+            <div class="pdf-section">
+                <h2>Alphabet Learning Book</h2>
+                <p>Interactive instructional design for Arabic literacy.</p>
+                <a href="كتاب الحروف النهائي.pdf" target="_blank" class="btn">Download Full PDF Portfolio</a>
+            </div>
+        </section>
+
+        <section id="certificates">
+            <h2 class="section-title">Professional Certificates</h2>
+            <div class="certificates-grid">
+                
+                <div class="cert-card">
+                    <h3>Freelancing Workshop Certificate</h3>
+                    <p style="margin-bottom:15px; font-size:0.9rem; color:#94a3b8;">TIEC @ Creativa - Introduction to Freelancing</p>
+                    <a href="Hadeer 's Certificate of Compilation - TIEC@Creativa.pdf" target="_blank" class="btn btn-sm">View Certificate PDF</a>
+                </div>
+
+                <div class="cert-card">
+                    <h3>Web Development Certificate</h3>
+                    <p style="margin-bottom:15px; font-size:0.9rem; color:#94a3b8;">TIEC @ Creativa - Introduction to Web Development</p>
+                    <a href="Hadeer 's Certificate of Compilation - TIEC@Creativa1.pdf" target="_blank" class="btn btn-sm">View Certificate PDF</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="work">
+            <h2 class="section-title">Creative Works Gallery</h2>
+            <div class="portfolio-grid">
+                
+                <div class="card">
+                    <video controls class="media">
+                        <source src="InShot_20250419_212502485.mp4" type="video/mp4">
+                    </video>
+                    <div class="info"><h3>Motion Graphics Work</h3></div>
+                </div>
+
+                <div class="card">
+                    <video controls class="media">
+                        <source src="فيديو تجميعي للمشاريع.mp4" type="video/mp4">
+                    </video>
+                    <div class="info"><h3>Projects Showcase Reel</h3></div>
+                </div>
+
+                <div class="card">
+                    <img src="هديرر3.jpeg" class="media" alt="Creative Content Strategy">
+                    <div class="info"><h3>Creative Content Strategy</h3></div>
+                </div>
+
+                <div class="card">
+                    <img src="هديررر02.jpeg" class="media" alt="Visual Update">
+                    <div class="info"><h3>Visual Content Update</h3></div>
+                </div>
+
+                <div class="card">
+                    <img src="WhatsApp Image 2026-04-26 at 9.10.22 PM.jpeg" class="media" alt="Identity">
+                    <div class="info"><h3>Visual Identity Design</h3></div>
+                </div>
+
+                <div class="card">
+                    <img src="هديررررر.jpeg" class="media" alt="UI Design">
+                    <div class="info"><h3>Interface Design</h3></div>
+                </div>
+
+                <div class="card">
+                    <img src="WhatsApp Image 2026-04-26 at 9.11.09 PM0.jpeg" class="media" alt="Branding">
+                    <div class="info"><h3>Graphic Branding Mastery</h3></div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="mailto:hadeerazmy8@gmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/hadeer-3zmy-781805269/" target="_blank">LinkedIn</a>
+                <a href="https://sites.google.com/view/electronic-environment" target="_blank">Google Site</a>
+            </div>
+            <p style="margin-top: 25px; font-size: 0.8rem; color: #475569;">© 2026 Hadeer Mohamed Azmy. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
